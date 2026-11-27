@@ -4,6 +4,8 @@ L'Europe géographique coupée en 1 000 territoires de superficie voisine. La c�
 
 Carte : <https://nodkon.github.io/mille-liechtenstein/>
 
+Le dépôt est <https://github.com/nodkon/mille-liechtenstein>. Un push sur `main` republie le dossier `web/`.
+
 La formule est de Hans-Hermann Hoppe : une Europe de mille Liechtenstein. Le Liechtenstein réel fait 160 km². Un territoire médian de la carte en fait plusieurs dizaines.
 
 ## Voir la carte
