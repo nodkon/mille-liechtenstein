@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="L'Europe géographique en 1 000 territoires de superficie voisine. La côte est réelle. Le nom vient d'un siège historique.">
+<title>L'Europe des mille Liechtenstein</title>
+<link rel="canonical" href="https://nodkon.github.io/mille-liechtenstein/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%238e2f2a' width='16' height='16'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside id="panel">
+    <header>
+      <p class="kicker">Atlas</p>
+      <h1>L'Europe des mille Liechtenstein</h1>
+      <p class="deck" id="deck"></p>
+    </header>
+    <div class="stats" id="stats"></div>
+    <div class="tools">
+      <label class="search">
+        <span class="sr">Chercher un territoire</span>
+        <input id="q" type="search" placeholder="Chercher un nom, un pays, une date" autocomplete="off">
+      </label>
+      <div class="row">
+        <label>Pays actuel
+          <select id="pays"></select>
+        </label>
+        <label>Type
+          <select id="famille"></select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Trier
+          <select id="tri">
+            <option value="nom">Nom</option>
+            <option value="km2">Superficie</option>
+            <option value="debut">Ancienneté</option>
+          </select>
+        </label>
+        <label>Couleur
+          <select id="mode">
+            <option value="type">Par type</option>
+            <option value="densite">Par densité de sièges</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="fiche"></div>
+    <p class="count" id="count"></p>
+    <ol id="liste"></ol>
+    <details class="methode">
+      <summary>Méthode et sources</summary>
+      <div id="methode"></div>
+    </details>
+  </aside>
+  <div class="mapwrap">
+    <div id="map"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div>
+<script src="vendor/leaflet.js"></script>
+<script src="entites.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
